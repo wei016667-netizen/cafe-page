@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="南岸咖啡：一间提供手冲咖啡、轻食与安静工作空间的社区咖啡店。"
+    />
+    <title>南岸咖啡 | 城市里的慢一点</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-content">
+        <a class="brand" href="#top" aria-label="回到南岸咖啡首页">
+          <span class="brand-name">南岸</span>
+          <span class="brand-subtitle">COFFEE / STUDIO</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="打开导航菜单"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+        >
+          菜单
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="主导航">
+          <a href="#story">关于我们</a>
+          <a href="#menu">本周菜单</a>
+          <a href="#visit">到店信息</a>
+          <a class="nav-cta" href="#contact">联系到店</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/cafe-hero.png"
+          alt="一间打开玻璃门的现代咖啡店，能看到吧台、咖啡机和店内座位"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <p class="eyebrow">EVERY DAY, A LITTLE SLOWER</p>
+          <h1 id="hero-title">把今天的<br />片刻留给自己。</h1>
+          <p class="hero-copy">
+            南岸是一间社区咖啡店。我们提供认真制作的咖啡、简单好吃的轻食，和一张可以安心坐下来的桌子。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">看看本周菜单</a>
+            <a class="text-link" href="#visit">查看营业时间 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro section" id="story" aria-labelledby="story-title">
+        <div class="container intro-layout">
+          <p class="section-label">ABOUT NANAN</p>
+          <div>
+            <h2 id="story-title">不赶时间，咖啡才会有自己的节奏。</h2>
+            <p>
+              我们相信一杯好咖啡不必复杂。新鲜烘焙的豆子、稳定的萃取、友好的交流，再加上一点留白，就是南岸每天想带给你的体验。
+            </p>
+            <a class="text-link dark-link" href="#visit">来店里坐坐 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-strip" aria-label="咖啡店特色">
+        <div class="container detail-grid">
+          <article>
+            <p class="detail-number">01</p>
+            <h3>每周新豆</h3>
+            <p>来自不同产区的小批次咖啡豆，保持新鲜与变化。</p>
+          </article>
+          <article>
+            <p class="detail-number">02</p>
+            <h3>简单轻食</h3>
+            <p>当日烘焙的面包、三明治和季节甜点，刚好配一杯咖啡。</p>
+          </article>
+          <article>
+            <p class="detail-number">03</p>
+            <h3>安静一会儿</h3>
+            <p>有适合聊天的长桌，也有适合阅读和工作的靠窗座位。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu section" id="menu" aria-labelledby="menu-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">THIS WEEK'S MENU</p>
+              <h2 id="menu-title">本周菜单</h2>
+            </div>
+            <p>价格为示例内容，可替换成真实商家的菜单和价格。</p>
+          </div>
+
+          <div class="menu-grid">
+            <article class="menu-item" tabindex="0">
+              <div class="menu-photo photo-latte" aria-hidden="true"></div>
+              <div class="menu-item-top">
+                <h3>日晒拿铁</h3>
+                <span>¥32</span>
+              </div>
+              <p>埃塞俄比亚日晒豆、牛奶、淡淡莓果香气。</p>
+            </article>
+            <article class="menu-item featured-item" tabindex="0">
+              <div class="menu-photo photo-cold-brew" aria-hidden="true"></div>
+              <p class="item-tag">本周推荐</p>
+              <div class="menu-item-top">
+                <h3>海盐冷萃</h3>
+                <span>¥35</span>
+              </div>
+              <p>低温萃取 18 小时，清爽顺滑，加入少量海盐奶盖。</p>
+            </article>
+            <article class="menu-item" tabindex="0">
+              <div class="menu-photo photo-pour-over" aria-hidden="true"></div>
+              <div class="menu-item-top">
+                <h3>手冲单品</h3>
+                <span>¥38 起</span>
+              </div>
+              <p>每日两款轮换豆单，欢迎告诉咖啡师你的风味偏好。</p>
+            </article>
+            <article class="menu-item" tabindex="0">
+              <div class="menu-photo photo-croissant" aria-hidden="true"></div>
+              <div class="menu-item-top">
+                <h3>火腿芝士可颂</h3>
+                <span>¥28</span>
+              </div>
+              <p>现烤可颂、火腿、芝士与芝麻菜，适合作为轻松的午餐。</p>
+            </article>
+            <article class="menu-item" tabindex="0">
+              <div class="menu-photo photo-yuzu" aria-hidden="true"></div>
+              <div class="menu-item-top">
+                <h3>柚子气泡美式</h3>
+                <span>¥34</span>
+              </div>
+              <p>浓缩咖啡、柚子和气泡水，明亮、干净、带一点酸甜。</p>
+            </article>
+            <article class="menu-item" tabindex="0">
+              <div class="menu-photo photo-cheesecake" aria-hidden="true"></div>
+              <div class="menu-item-top">
+                <h3>巴斯克芝士蛋糕</h3>
+                <span>¥26</span>
+              </div>
+              <p>外层微焦，中心柔软，适合和一杯热拿铁慢慢吃完。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit section" id="visit" aria-labelledby="visit-title">
+        <div class="container visit-layout">
+          <div>
+            <p class="section-label">COME BY</p>
+            <h2 id="visit-title">今天，来喝一杯吗？</h2>
+            <p>
+              这是一页用于练习的小商家网站示例。未来你可以把店名、地址、菜单、电话替换成真实客户的信息。
+            </p>
+          </div>
+
+          <div class="visit-information">
+            <div class="info-row">
+              <span>地址</span>
+              <p>上海市静安区安远路 208 号</p>
+            </div>
+            <div class="info-row">
+              <span>营业时间</span>
+              <p>周一至周日 08:30 - 20:00</p>
+            </div>
+            <div class="info-row">
+              <span>联系方式</span>
+              <a href="tel:021-5555-0820">021-5555-0820</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div>
+            <p class="section-label light-label">NANAN COFFEE</p>
+            <h2 id="contact-title">想为你留一张桌子。</h2>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-light" href="tel:021-5555-0820">电话联系</a>
+            <a class="text-link light-link" href="mailto:hello@nanan-coffee.example">hello@nanan-coffee.example</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>南岸咖啡 - 小商家展示页练习</p>
+        <p>© <span id="current-year"></span> NANAN COFFEE</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
